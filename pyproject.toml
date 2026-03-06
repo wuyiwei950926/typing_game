@@ -1,5 +1,9 @@
 [project]
+<<<<<<< HEAD
 name = "typing-game"
+=======
+name = "1114-pyhw"
+>>>>>>> 809c8255cd982800db3351e69b4cfb168f9688a6
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -7,8 +11,11 @@ requires-python = ">=3.11"
 dependencies = [
     "matplotlib>=3.10.8",
 ]
+<<<<<<< HEAD
 
 [tool.uv.workspace]
 members = [
     "1114_PYHW",
 ]
+=======
+>>>>>>> 809c8255cd982800db3351e69b4cfb168f9688a6

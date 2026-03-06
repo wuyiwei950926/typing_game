@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import tkinter as tk
 import random
 
@@ -235,3 +236,11 @@ class TypingGame:
 root = tk.Tk()
 TypingGame(root)
 root.mainloop()
+=======
+def main():
+    print("Hello from 1114-pyhw!")
+
+
+if __name__ == "__main__":
+    main()
+>>>>>>> 809c8255cd982800db3351e69b4cfb168f9688a6
